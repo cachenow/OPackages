@@ -241,7 +241,6 @@ luci-app-crontab-wizard
 luci-app-cupsd
 luci-app-dae
 luci-app-daed
-luci-app-daede
 luci-app-daeuniverse
 luci-app-ddns
 luci-app-ddnsto
