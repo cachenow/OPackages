@@ -136,6 +136,7 @@ jpcre2
 k3-firmware
 kai
 kai-agent
+kai-runtime-tools
 kai_session
 kaiplus
 kimi
