@@ -324,6 +324,7 @@ luci-app-homeproxy
 luci-app-homeproxy-pro
 luci-app-homeredirect
 luci-app-hotplug
+luci-app-hqos
 luci-app-htreader
 luci-app-hypermodem
 luci-app-ifb-shaper
