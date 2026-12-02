@@ -573,6 +573,7 @@ luci-app-uugamebooster
 luci-app-v2raya-nextgen
 luci-app-vantage
 luci-app-vantage-aps
+luci-app-vantage-tailscale
 luci-app-vantage-traffic
 luci-app-vaultwarden
 luci-app-verysync
