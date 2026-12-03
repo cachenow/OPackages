@@ -9,6 +9,7 @@ UA-Mask
 UnblockNeteaseMusic
 UnblockNeteaseMusic-Go
 aavmf
+adblock
 adbyby
 agentflow
 airconnect
@@ -172,8 +173,8 @@ luci-app-3cat
 luci-app-3proxy
 luci-app-51ddns
 luci-app-accesscontrol-plus
+luci-app-adblock
 luci-app-adguardhome
-luci-app-advancedplus
 luci-app-agent2api
 luci-app-agentflow
 luci-app-airconnect
@@ -203,7 +204,6 @@ luci-app-beszel-agent
 luci-app-bitsrunlogin-go
 luci-app-bridge
 luci-app-broadbandacc
-luci-app-bypass
 luci-app-caddy
 luci-app-campusnet
 luci-app-cd8021x
@@ -252,7 +252,6 @@ luci-app-diskbox
 luci-app-disks-info
 luci-app-dlna-player
 luci-app-dnscrypt-proxy2
-luci-app-dnsfilter
 luci-app-dnsguard
 luci-app-dnsleaktest
 luci-app-dnsmasq-ipset
@@ -321,7 +320,6 @@ luci-app-homeassistant
 luci-app-homebox
 luci-app-homebridge
 luci-app-homeproxy
-luci-app-homeproxy-pro
 luci-app-homeredirect
 luci-app-hotplug
 luci-app-hqos
@@ -392,12 +390,11 @@ luci-app-mtphotos
 luci-app-multiaccountdial
 luci-app-music-remote-center
 luci-app-mwan3-ledhelper-nft
-luci-app-my-dnshelper
+luci-app-mwan3-nft
 luci-app-mymind
 luci-app-n2n
 luci-app-nastools
 luci-app-nat6-helper
-luci-app-natmap
 luci-app-natmapt
 luci-app-natter
 luci-app-natter2
@@ -534,7 +531,6 @@ luci-app-switchtools
 luci-app-syncdial
 luci-app-syncthing
 luci-app-synology
-luci-app-syscontrol
 luci-app-sysctl
 luci-app-systools
 luci-app-sysuh3c
@@ -579,6 +575,7 @@ luci-app-vaultwarden
 luci-app-verysync
 luci-app-virtualdog
 luci-app-vless-core
+luci-app-vnt2
 luci-app-wan-mac
 luci-app-watchcat
 luci-app-watchdog
@@ -588,7 +585,6 @@ luci-app-webviewdev
 luci-app-webvirtcloud
 luci-app-weechat
 luci-app-wifidog
-luci-app-wizard
 luci-app-wizzard
 luci-app-wolplus
 luci-app-wrqr
@@ -693,10 +689,10 @@ mwan3-ledhelper
 mwan3-nft
 mxsldr
 my-default-settings
-my-dnshelper
 n2n
 naiveproxy
 natflow
+natmap
 natter
 natter2
 ndisc
@@ -731,7 +727,6 @@ openwrt-hv-tools
 openwrt-luci-proto-tinc
 openwrt-mproxy
 openwrt-mwgp
-openwrt-natmap
 openwrt-natmapt
 openwrt-nezhav1
 openwrt-peanut
