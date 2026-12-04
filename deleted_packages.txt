@@ -313,6 +313,7 @@ luci-app-gpsysupgrade
 luci-app-guest-wifi
 luci-app-guest-wifi-js
 luci-app-haproxy-manager
+luci-app-harbor-file-pro
 luci-app-heimdall
 luci-app-hermes
 luci-app-hijpass
@@ -534,9 +535,9 @@ luci-app-synology
 luci-app-sysctl
 luci-app-systools
 luci-app-sysuh3c
+luci-app-tailscale
 luci-app-tailscale-community
 luci-app-tailscale-next
-luci-app-tailscale-ng
 luci-app-taskplan
 luci-app-tasks
 luci-app-taskschedule
@@ -692,7 +693,6 @@ my-default-settings
 n2n
 naiveproxy
 natflow
-natmap
 natter
 natter2
 ndisc
