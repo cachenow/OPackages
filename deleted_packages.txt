@@ -633,6 +633,7 @@ luci-theme-7dollar
 luci-theme-alpha
 luci-theme-aurora
 luci-theme-carbon
+luci-theme-dashboard
 luci-theme-design
 luci-theme-fluent
 luci-theme-fluent-lite
