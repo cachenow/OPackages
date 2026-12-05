@@ -156,7 +156,6 @@ libvirt
 libvirt-glib
 libvirt-python
 libxml2-python
-lingtigameacc
 linkback
 linkease
 linkease-app-entry
@@ -213,7 +212,6 @@ luci-app-cf-dns-speedtest
 luci-app-cf-optimizer
 luci-app-change-mac
 luci-app-chatgpt-web
-luci-app-chinadns-ng
 luci-app-chinesesubfinder
 luci-app-chongyoung
 luci-app-chongyoung2.0
@@ -355,7 +353,6 @@ luci-app-kodexplorer
 luci-app-kucat-config
 luci-app-lanraragi
 luci-app-librespeed
-luci-app-lingtigameacc
 luci-app-linkback
 luci-app-linkease
 luci-app-linkeasefull
@@ -522,7 +519,6 @@ luci-app-ssrust
 luci-app-ssserver-next
 luci-app-ssw
 luci-app-store
-luci-app-subconverter
 luci-app-substore
 luci-app-sunpanel
 luci-app-supervisord
@@ -593,7 +589,6 @@ luci-app-wrtbwmon
 luci-app-wwand
 luci-app-wxedge
 luci-app-xclient
-luci-app-xjay
 luci-app-xkcptun
 luci-app-xl2tpd
 luci-app-xray
@@ -812,7 +807,6 @@ sqm-scripts-extra
 ssd1306
 ssw
 stm32flash-gd
-sub-web
 subconverter
 sunpanel
 supervisor
