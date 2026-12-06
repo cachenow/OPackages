@@ -3479,4 +3479,68 @@
 
 	window.XHR = XHR;
 	window.LuCI = LuCI;
+
+	/* Sync <html data-darkmode="true|false"> from html/body data-*(-mode|-theme*) attributes or prefers-color-scheme */
+	const rootEl = document.documentElement;
+	if (rootEl && typeof MutationObserver !== 'undefined') {
+		const modeAttrRe = /^data.*(?:-mode|-theme.*)$/i;
+		const mediaQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+		let observedBody = null;
+
+		const parseModeValue = val => {
+			if (typeof val !== 'string')
+				return null;
+			const v = val.trim().toLowerCase();
+			return v === 'dark' ? 'true' : (v === 'light' ? 'false' : null);
+		};
+
+		const scanModeAttrs = el => {
+			if (!el || !el.attributes)
+				return null;
+			for (let i = 0; i < el.attributes.length; i++) {
+				const attr = el.attributes[i];
+				if (!modeAttrRe.test(attr.name))
+					continue;
+				const mapped = parseModeValue(attr.value);
+				if (mapped !== null)
+					return mapped;
+			}
+			return null;
+		};
+
+		const applyDarkMode = mapped => {
+			if (rootEl.getAttribute('data-darkmode') !== mapped)
+				rootEl.setAttribute('data-darkmode', mapped);
+		};
+
+		const syncDarkMode = () => {
+			const mapped = scanModeAttrs(rootEl) ?? scanModeAttrs(document.body) ??
+				((mediaQuery && mediaQuery.matches) ? 'true' : 'false');
+			applyDarkMode(mapped);
+		};
+
+		const attrObserver = new MutationObserver(mutations => {
+			for (let i = 0; i < mutations.length; i++) {
+				const m = mutations[i];
+				if (m.type !== 'attributes' || !m.attributeName || !modeAttrRe.test(m.attributeName))
+					continue;
+				const direct = parseModeValue(m.target.getAttribute(m.attributeName));
+				if (direct !== null)
+					applyDarkMode(direct);
+				else
+					syncDarkMode();
+			}
+		});
+
+		attrObserver.observe(rootEl, { attributes: true });
+
+		if (mediaQuery) {
+			if (typeof mediaQuery.addEventListener === 'function')
+				mediaQuery.addEventListener('change', syncDarkMode);
+			else if (typeof mediaQuery.addListener === 'function')
+				mediaQuery.addListener(syncDarkMode);
+		}
+
+		syncDarkMode();
+	}
 })(window, document);
