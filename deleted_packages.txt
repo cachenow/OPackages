@@ -364,6 +364,7 @@ luci-app-lucky
 luci-app-mac
 luci-app-macvlan
 luci-app-mail
+luci-app-maofan
 luci-app-memos
 luci-app-mentohust
 luci-app-meow
@@ -640,6 +641,7 @@ luci-theme-kucat
 luci-theme-lightblue
 luci-theme-liquid
 luci-theme-luxe
+luci-theme-maofan
 luci-theme-material3
 luci-theme-merona
 luci-theme-noobwrt
@@ -655,6 +657,8 @@ luci-theme-vantage
 luci-themedog
 lucky
 lux
+maofan-data
+maofan-stun
 maxminddb-dump-country
 meig-cm
 mentohust
