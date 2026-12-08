@@ -64,6 +64,7 @@ dnsforwarder
 docker-lan-bridge
 dockerd
 dockermanager
+doti-kids-router
 dsh
 dsmboot
 dsvpn
@@ -245,6 +246,7 @@ luci-app-ddnsto
 luci-app-demon
 luci-app-design-config
 luci-app-devgate
+luci-app-device-gateway
 luci-app-device-manager
 luci-app-diskbox
 luci-app-disks-info
