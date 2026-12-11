@@ -29,6 +29,7 @@ baidupcs-go
 baidusdk
 beszel-agent
 bitsrunlogin-go
+bmx280
 boltbrowser
 brlaser
 brook
@@ -127,6 +128,7 @@ internet-detector-mod-email
 internet-detector-mod-modem-restart
 internet-detector-mod-telegram
 iolines
+iolinesd
 ipcalc
 ipset-lists
 ipt2socks
@@ -815,6 +817,7 @@ ssw
 stm32flash-gd
 subconverter
 sunpanel
+sunxi-tools
 supervisor
 svcontrol
 svupgrade
