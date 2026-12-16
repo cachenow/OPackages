@@ -203,6 +203,7 @@ luci-app-baidudrive
 luci-app-bandix
 luci-app-beardropper
 luci-app-beszel-agent
+luci-app-bird-babel
 luci-app-bitsrunlogin-go
 luci-app-bridge
 luci-app-broadbandacc
