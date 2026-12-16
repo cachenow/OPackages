@@ -209,6 +209,7 @@ luci-app-bridge
 luci-app-broadbandacc
 luci-app-caddy
 luci-app-campusnet
+luci-app-casx
 luci-app-cd8021x
 luci-app-cellled
 luci-app-cellularstatus
@@ -240,6 +241,7 @@ luci-app-cpufreq
 luci-app-cpulimit
 luci-app-cqustdotnet
 luci-app-crontab-wizard
+luci-app-crossdesk
 luci-app-cupsd
 luci-app-dae
 luci-app-daed
@@ -473,6 +475,7 @@ luci-app-qiyougamebooster
 luci-app-qos-emong
 luci-app-qosify
 luci-app-qosmate
+luci-app-quarkopen
 luci-app-quickactions
 luci-app-quickfile
 luci-app-quickstart
@@ -490,6 +493,7 @@ luci-app-rtorrent
 luci-app-rtp2httpd
 luci-app-run
 luci-app-runmynas
+luci-app-runtime-installer
 luci-app-rustdesk-server
 luci-app-safeshield
 luci-app-samba4
@@ -529,6 +533,7 @@ luci-app-substore
 luci-app-sunpanel
 luci-app-supervisord
 luci-app-suselogin
+luci-app-sweetreader
 luci-app-switch-lan-play
 luci-app-switchtools
 luci-app-syncdial
