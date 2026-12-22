@@ -330,6 +330,7 @@ luci-app-hotplug
 luci-app-hqos
 luci-app-htreader
 luci-app-hypermodem
+luci-app-iconhub
 luci-app-ifb-shaper
 luci-app-ikoolproxy
 luci-app-immich
@@ -456,6 +457,7 @@ luci-app-pingcontrol
 luci-app-pingpacket
 luci-app-plex
 luci-app-podman
+luci-app-portalbitrate
 luci-app-poweroff
 luci-app-poweroffdevice
 luci-app-powersupply
@@ -508,6 +510,7 @@ luci-app-shanligong
 luci-app-shortcutmenu
 luci-app-shunt
 luci-app-shutdown
+luci-app-sidestore-loopback
 luci-app-smart-reboot
 luci-app-smartdns
 luci-app-smartsafehub
@@ -756,6 +759,7 @@ pikpak-webdav
 pingcontrol
 polarssl
 polipo
+portalbitrate
 powersupply
 pptpd-ext
 profiletime
