@@ -452,6 +452,7 @@ luci-app-passwall2
 luci-app-pcimodem
 luci-app-penpot
 luci-app-photoprism
+luci-app-picoclaw-ng
 luci-app-pikpak-webdav
 luci-app-pingcontrol
 luci-app-pingpacket
@@ -495,7 +496,6 @@ luci-app-rtorrent
 luci-app-rtp2httpd
 luci-app-run
 luci-app-runmynas
-luci-app-runtime-installer
 luci-app-rustdesk-server
 luci-app-safeshield
 luci-app-samba4
@@ -777,6 +777,7 @@ qminfo
 qosmate
 qt6base
 qt6tools
+quarkopen
 quectel-cm
 quectel_MHI
 quectel_QMI_WWAN
