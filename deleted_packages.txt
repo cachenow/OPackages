@@ -120,6 +120,7 @@ homebox
 homeredirect
 honk
 hotplug-generator
+htdocs
 hysteria
 ifb-shaper
 ifmetric
@@ -171,6 +172,7 @@ linux-serial-test
 lua-maxminddb
 lua-neturl
 lua-periphery
+luasrc
 luci-app-3cat
 luci-app-3proxy
 luci-app-51ddns
@@ -313,6 +315,7 @@ luci-app-gogs
 luci-app-gost
 luci-app-gowebdav
 luci-app-gpioled
+luci-app-gps
 luci-app-gpsysupgrade
 luci-app-guest-wifi
 luci-app-guest-wifi-js
@@ -358,6 +361,7 @@ luci-app-kaiplus
 luci-app-kimi
 luci-app-kodexplorer
 luci-app-kucat-config
+luci-app-kwall
 luci-app-lanraragi
 luci-app-librespeed
 luci-app-linkback
@@ -433,6 +437,7 @@ luci-app-openclaw
 luci-app-openclawmgr
 luci-app-opencode
 luci-app-openlist2
+luci-app-openthread
 luci-app-openvpn-client
 luci-app-openvpn-plus
 luci-app-openvpn-server-client
@@ -568,6 +573,7 @@ luci-app-transmission
 luci-app-ttl
 luci-app-typecho
 luci-app-ua2f
+luci-app-uapi
 luci-app-ubuntu
 luci-app-ubuntu2
 luci-app-unblockneteasemusic
@@ -757,6 +763,7 @@ phicomm-k3screenctrl
 phtunnel
 pikpak-webdav
 pingcontrol
+po
 polarssl
 polipo
 portalbitrate
@@ -792,6 +799,7 @@ report
 rhash
 rkp-ipid
 rms
+root
 rosy-file-server
 routelinkd
 routergo
