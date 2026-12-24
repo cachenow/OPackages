@@ -147,6 +147,7 @@ kimi
 kismet
 ks-cli
 ksmbd-tools
+lcd
 libart
 libbrotli
 libcron
