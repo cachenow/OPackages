@@ -33,6 +33,7 @@ bmx280
 boltbrowser
 brlaser
 brook
+bubblewrap
 cdnspeedtest
 cellled
 changeguard
@@ -676,6 +677,7 @@ luci-theme-vantage
 luci-themedog
 lucky
 lux
+magpie
 maofan-data
 maofan-stun
 maxminddb-dump-country
