@@ -170,6 +170,7 @@ linkeasefull
 linkeasefull-web
 linkspace
 linux-serial-test
+lookout
 lua-maxminddb
 lua-neturl
 lua-periphery
@@ -371,6 +372,7 @@ luci-app-linkeasefull-embed
 luci-app-lite-watchdog
 luci-app-liteportal
 luci-app-log
+luci-app-lookout
 luci-app-lucky
 luci-app-mac
 luci-app-macvlan
