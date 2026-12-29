@@ -55,6 +55,7 @@ dae
 daed
 daemonlogger
 dcc2-wiwiz
+ddimension-feed
 ddnsto
 deepbot
 dhrystone
@@ -686,6 +687,7 @@ lucky
 lux
 magpie
 maofan-data
+maofan-screen
 maofan-stun
 maxminddb-dump-country
 meig-cm
@@ -768,6 +770,7 @@ ovmf
 p910nd
 pack
 package_kernel_tcp-brutal
+pcie_mhi
 pgyvpn
 phicomm-k3screenctrl
 phtunnel
@@ -782,15 +785,21 @@ profiletime
 proot
 ps3netsrv
 python-gobject-prebuilt
+python3-edlclient
 q
 qBittorrent-Enhanced-Edition
 qbittorrent
 qemu-vms
+qfenix
 qfirehose
+qflash
 qiyougamebooster
+qlog
 qmbimat
+qmi_wwan_q
 qminfo
 qosmate
+qrtr
 qt6base
 qt6tools
 quarkopen
@@ -807,6 +816,7 @@ redsocks2
 report
 rhash
 rkp-ipid
+rmnet-nss
 rms
 rosy-file-server
 routelinkd
@@ -819,6 +829,7 @@ rtp2httpd
 rust-bindgen
 rustdesk-server
 safeshield
+screencap
 scutclient
 sendat
 shadow-tls

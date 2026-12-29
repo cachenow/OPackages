@@ -31,6 +31,7 @@ netdata
 opkg
 shellsync
 sms-tool
+strongswan
 telegrambot
 ttyd
 vlmcsd
