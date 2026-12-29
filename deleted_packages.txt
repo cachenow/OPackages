@@ -124,6 +124,7 @@ hotplug-generator
 hysteria
 ifb-shaper
 ifmetric
+ikev2-manager-core
 internet-detector
 internet-detector-mod-email
 internet-detector-mod-modem-restart
@@ -201,6 +202,7 @@ luci-app-authshield
 luci-app-autoipsetadder
 luci-app-autorepeater
 luci-app-autoshell
+luci-app-autosign
 luci-app-autoupdate
 luci-app-baidudrive
 luci-app-bandix
@@ -336,6 +338,7 @@ luci-app-htreader
 luci-app-hypermodem
 luci-app-iconhub
 luci-app-ifb-shaper
+luci-app-ikev2-manager
 luci-app-ikoolproxy
 luci-app-immich
 luci-app-interfaces-statistics
@@ -412,6 +415,7 @@ luci-app-natter
 luci-app-natter2
 luci-app-navidrome
 luci-app-nekobox
+luci-app-netbird
 luci-app-netspeedtest
 luci-app-netstat
 luci-app-nettask
@@ -721,6 +725,7 @@ natter
 natter2
 ndisc
 net-snmp-ssl
+netbird
 nexttrace
 nft-geoip
 ngrokc
