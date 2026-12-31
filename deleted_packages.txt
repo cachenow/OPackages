@@ -496,6 +496,7 @@ luci-app-quickfile
 luci-app-quickstart
 luci-app-ramfree
 luci-app-rclone
+luci-app-rddns
 luci-app-redsocks
 luci-app-repeater
 luci-app-report
@@ -813,6 +814,7 @@ quickjspp
 quickstart
 quickstart-netpolicy
 rapidjson
+rddns
 redsocks2
 report
 rhash
