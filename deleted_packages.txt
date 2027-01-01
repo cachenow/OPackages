@@ -893,6 +893,7 @@ ucl
 udp2raw
 udpspeeder
 unishare
+update
 upx
 upx-static
 usque
