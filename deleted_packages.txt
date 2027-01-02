@@ -126,6 +126,7 @@ hysteria
 ifb-shaper
 ifmetric
 ikev2-manager-core
+include
 internet-detector
 internet-detector-mod-email
 internet-detector-mod-modem-restart
@@ -146,6 +147,7 @@ kai-agent
 kai-runtime-tools
 kai_session
 kaiplus
+keys
 kimi
 kismet
 ks-cli
